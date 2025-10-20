@@ -1,0 +1,145 @@
+***************************************************************************************
+***************************************************************************************
+ROOTfile: /cache/hallc/c-nps/analysis/online/replays/production/nps_hms_skim_6909_1_-1.root
+Run Number                             6909
+File name                              worksim/dataYield/x60_3_LH2/6909.root
+Delta Cut                              -8 to 8
+E/p Cut                                0.6
+Central Theta                          -16.48
+Central Momentum                       5.878
+Cerenekov Cut                          2
+Current Cut (BCM4C)                    2
+Prescale Factor                        1
+Average Current (BCM4C)                41.2820 uA
+Boiling Correction                     98.9473+/-0.3055% (de/e=0.0031)
+Livetime                               99.4649+/-0.0000% (de/e=0.0000)
+Tracking Efficiency                    99.6700 % (de/e=0.0020)
+Trigger Efficiency                     99.9434 % (de/e=0.0003)
+Pion Contamintaion (mean +/- rms)      0.0000 +/- 0.0000 % (de/e=0.0010)
+Cerenkov Efficiency (mean +/- rms)     98.0000 +/- 0.0008 % (de/e=0.0030)
+Calorimeter Efficiency (mean +/- rms)  99.8000 +/- 0.0000 % (de/e=0.0020)
+Good electrons (raw)                   2761302.0000
+Good electrons (corr)                  2849501.3178
+The integral of hdd                    2849501.3177
+Charge (BCM4A)                         60153.7840 uC.
+QNY raw with prescale                  45.9040 e-/mC
+QNY corrected (flat corrections)       46.3300 e-/mC
+QNY corrected (all corrections)        47.3703 e-/mC
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+ROOTfile: /cache/hallc/c-nps/analysis/online/replays/production/nps_hms_skim_4133_1_-1.root_2nd
+Run Number                             4133
+File name                              worksim/dataYield/x60_3_LH2/4133.root
+Delta Cut                              -8 to 8
+E/p Cut                                0.6
+Central Theta                          -16.48
+Central Momentum                       5.878
+Cerenekov Cut                          2
+Current Cut (BCM4C)                    2
+Prescale Factor                        1
+Average Current (BCM4C)                22.9630 uA
+Boiling Correction                     99.4144+/-0.1699% (de/e=0.0017)
+Livetime                               99.9021+/-0.0000% (de/e=0.0000)
+Tracking Efficiency                    99.6400 % (de/e=0.0020)
+Trigger Efficiency                     99.9465 % (de/e=0.0003)
+Pion Contamintaion (mean +/- rms)      0.0000 +/- 0.0000 % (de/e=0.0010)
+Cerenkov Efficiency (mean +/- rms)     98.0000 +/- 0.0003 % (de/e=0.0030)
+Calorimeter Efficiency (mean +/- rms)  99.8000 +/- 0.0000 % (de/e=0.0020)
+Good electrons (raw)                   873337.0000
+Good electrons (corr)                  897530.7080
+The integral of hdd                    897530.7080
+Charge (BCM4A)                         25557.9910 uC.
+QNY raw with prescale                  34.1708 e-/mC
+QNY corrected (flat corrections)       34.3462 e-/mC
+QNY corrected (all corrections)        35.1174 e-/mC
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+ROOTfile: /cache/hallc/c-nps/analysis/online/replays/production/nps_hms_skim_4150_1_-1.root_2nd
+Run Number                             4150
+File name                              worksim/dataYield/x60_3_LH2/4150.root
+Delta Cut                              -8 to 8
+E/p Cut                                0.6
+Central Theta                          -16.48
+Central Momentum                       5.878
+Cerenekov Cut                          2
+Current Cut (BCM4C)                    2
+Prescale Factor                        1
+Average Current (BCM4C)                22.6790 uA
+Boiling Correction                     99.4217+/-0.1678% (de/e=0.0017)
+Livetime                               99.8535+/-0.0000% (de/e=0.0000)
+Tracking Efficiency                    99.6100 % (de/e=0.0020)
+Trigger Efficiency                     99.9475 % (de/e=0.0003)
+Pion Contamintaion (mean +/- rms)      0.0000 +/- 0.0000 % (de/e=0.0010)
+Cerenkov Efficiency (mean +/- rms)     98.0000 +/- 0.0003 % (de/e=0.0030)
+Calorimeter Efficiency (mean +/- rms)  99.8000 +/- 0.0000 % (de/e=0.0020)
+Good electrons (raw)                   776310.0000
+Good electrons (corr)                  798436.5251
+The integral of hdd                    798436.5251
+Charge (BCM4A)                         22752.5380 uC.
+QNY raw with prescale                  34.1197 e-/mC
+QNY corrected (flat corrections)       34.3216 e-/mC
+QNY corrected (all corrections)        35.0922 e-/mC
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+ROOTfile: /cache/hallc/c-nps/analysis/online/replays/production/nps_hms_skim_4169_1_-1.root_2nd
+Run Number                             4169
+File name                              worksim/dataYield/x60_3_LH2/4169.root
+Delta Cut                              -8 to 8
+E/p Cut                                0.6
+Central Theta                          -16.48
+Central Momentum                       5.878
+Cerenekov Cut                          2
+Current Cut (BCM4C)                    2
+Prescale Factor                        1
+Average Current (BCM4C)                21.6790 uA
+Boiling Correction                     99.4472+/-0.1604% (de/e=0.0016)
+Livetime                               99.8254+/-0.0000% (de/e=0.0000)
+Tracking Efficiency                    99.6600 % (de/e=0.0020)
+Trigger Efficiency                     99.9486 % (de/e=0.0003)
+Pion Contamintaion (mean +/- rms)      0.0000 +/- 0.0000 % (de/e=0.0010)
+Cerenkov Efficiency (mean +/- rms)     98.0000 +/- 0.0003 % (de/e=0.0030)
+Calorimeter Efficiency (mean +/- rms)  99.8000 +/- 0.0000 % (de/e=0.0020)
+Good electrons (raw)                   642262.0000
+Good electrons (corr)                  660415.0371
+The integral of hdd                    660415.0371
+Charge (BCM4A)                         18806.0060 uC.
+QNY raw with prescale                  34.1520 e-/mC
+QNY corrected (flat corrections)       34.3461 e-/mC
+QNY corrected (all corrections)        35.1172 e-/mC
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+***************************************************************************************
+ROOTfile: /cache/hallc/c-nps/analysis/online/replays/production/nps_hms_skim_2845_1_-1.root
+Run Number                             2845
+File name                              worksim/dataYield/x60_3_LH2/2845.root
+Delta Cut                              -8 to 8
+E/p Cut                                0.6
+Central Theta                          -16.48
+Central Momentum                       5.878
+Cerenekov Cut                          2
+Current Cut (BCM4C)                    2
+Prescale Factor                        1
+Average Current (BCM4C)                23.1400 uA
+Boiling Correction                     99.4099+/-0.1712% (de/e=0.0017)
+Livetime                               99.6685+/-0.0000% (de/e=0.0000)
+Tracking Efficiency                    99.7300 % (de/e=0.0020)
+Trigger Efficiency                     99.9745 % (de/e=0.0003)
+Pion Contamintaion (mean +/- rms)      0.0000 +/- 0.0000 % (de/e=0.0010)
+Cerenkov Efficiency (mean +/- rms)     98.0000 +/- 0.0004 % (de/e=0.0030)
+Calorimeter Efficiency (mean +/- rms)  99.8000 +/- 0.0010 % (de/e=0.0020)
+Good electrons (raw)                   1963980.0000
+Good electrons (corr)                  2020726.1508
+The integral of hdd                    2020726.1509
+Charge (BCM4A)                         54251.5070 uC.
+QNY raw with prescale                  36.2014 e-/mC
+QNY corrected (flat corrections)       36.4294 e-/mC
+QNY corrected (all corrections)        37.2474 e-/mC
+***************************************************************************************
+***************************************************************************************

@@ -1,0 +1,5 @@
+Cut effects are in terms of portion of events removed by that cut
+Run number	% of avg evt	Error	Trig	ps	Charge	Livetime	Tot evt	DIS yield	Cer cut effect	Delta cut effect	Cal cut effect	Caltr cut effect	DC tr eff	Norm DIS yield
+4004	1.01155	0.00214238	4	0	8.71	1.00243	3188915	1.50027e+06	0.0112239	0.312014	0.00109926	0.000864431	0.996514	172431
+4015	0.988452	0.00212845	4	0	8.59	1.00311	3080588	1.44683e+06	0.0116262	0.312195	0.00106603	0.000925998	0.99653	168493
+Avg yield for x36_5_LD2 (ps4 runs only): 170462
